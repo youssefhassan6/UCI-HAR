@@ -1,0 +1,9 @@
+import matplotlib.pyplot as plt
+
+plt.figure(figsize=(8,5))
+plt.plot(train_losses)
+plt.xlabel("Epoch")
+plt.ylabel("Loss")
+plt.title("Training Loss")
+plt.grid(True)
+plt.show()
